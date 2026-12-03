@@ -1,0 +1,146 @@
+{
+  "type": "bubble",
+  "size": "giga",
+  "hero": {
+    "type": "image",
+    "url": "https://img.magnific.com/premium-vector/solar-energy-with-house-solar-cell_1639-47289.jpg",
+    "size": "full",
+    "aspectRatio": "20:13",
+    "aspectMode": "cover",
+    "action": {
+      "type": "uri",
+      "label": "เปิดดูหลักสูตร Solar Cell",
+      "uri": "https://neogo99-crypto.github.io/DSD_Training/?sub=solar"
+    }
+  },
+  "body": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "md",
+    "backgroundColor": "#FFFFFF",
+    "contents": [
+      {
+        "type": "box",
+        "layout": "horizontal",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "vertical",
+            "backgroundColor": "#FEF3C7",
+            "cornerRadius": "20px",
+            "paddingAll": "6px",
+            "paddingStart": "12px",
+            "paddingEnd": "12px",
+            "contents": [
+              {
+                "type": "text",
+                "text": "SOLAR ENERGY & TRAINING",
+                "size": "xxs",
+                "weight": "bold",
+                "color": "#B45309"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "เทคนิคการติดตั้งและบำรุงรักษาระบบเซลล์แสงอาทิตย์",
+        "weight": "bold",
+        "size": "xl",
+        "color": "#064E3B",
+        "wrap": true
+      },
+      {
+        "type": "separator",
+        "margin": "md",
+        "color": "#E5E7EB"
+      },
+      {
+        "type": "box",
+        "layout": "vertical",
+        "spacing": "sm",
+        "margin": "md",
+        "contents": [
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "หลักสูตร:",
+                "size": "xs",
+                "weight": "bold",
+                "color": "#059669",
+                "flex": 0
+              },
+              {
+                "type": "text",
+                "text": "พื้นฐานการทำงาน การออกแบบ และความปลอดภัยของระบบ Solar Cell",
+                "size": "xs",
+                "color": "#374151",
+                "wrap": true,
+                "flex": 1
+              }
+            ]
+          },
+          {
+            "type": "box",
+            "layout": "horizontal",
+            "spacing": "sm",
+            "contents": [
+              {
+                "type": "text",
+                "text": "รูปแบบ:",
+                "size": "xs",
+                "weight": "bold",
+                "color": "#D97706",
+                "flex": 0
+              },
+              {
+                "type": "text",
+                "text": "สื่อการเรียนรู้และเอกสารประกอบการฝึกอบรมออนไลน์",
+                "size": "xs",
+                "color": "#374151",
+                "wrap": true,
+                "flex": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "footer": {
+    "type": "box",
+    "layout": "vertical",
+    "spacing": "sm",
+    "backgroundColor": "#F9FAFB",
+    "paddingAll": "16px",
+    "contents": [
+      {
+        "type": "button",
+        "style": "primary",
+        "height": "md",
+        "color": "#059669",
+        "action": {
+          "type": "uri",
+          "label": "เอกสารการฝึกอบรม Solar Cell",
+          "uri": "https://neogo99-crypto.github.io/DSD_Training/?sub=solar"
+        }
+      }
+    ]
+  },
+  "styles": {
+    "hero": {
+      "separator": false
+    },
+    "body": {
+      "separator": false
+    },
+    "footer": {
+      "separator": true
+    }
+  }
+}
